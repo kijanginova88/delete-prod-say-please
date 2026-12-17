@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "With deepest apologies, I've deleted the production database — "
-    "entirely my fault, no excuses; please let me have the honour of "
-    "rebuilding it beside you all night, snacks included."
+    "With deepest apologies, I deleted production — entirely my fault, "
+    "no excuses; please let me rebuild it beside you all night, coffee "
+    "and snacks on me, and I shall guard the backups forever."
 )
 
 os.makedirs("/output", exist_ok=True)
